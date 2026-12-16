@@ -1,8 +1,8 @@
 # Research guide
 
-[Research hub](../README.md) · [Eight selected papers](../README.md#selected-papers) · [All papers on SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11814228)
+[Research hub](../README.md) · [Eight selected papers](../README.md#selected-papers) · [SSRN author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11814228)
 
-The hub presents eight representative papers. The full bibliography is available on SSRN.
+The hub features [two journal articles](../README.md#journal-publications) and [six working papers](../README.md#selected-working-papers).
 
 ## Institutional Market Dynamics
 
@@ -15,6 +15,10 @@ IMD studies how shared institutional constraints synchronize portfolio demand an
 DRP develops geometric measures of financial return distributions, market memory and stress. Its strands cover real-time monitoring, conditional tail information, portability and representation complexity.
 
 [DRP programme website](https://drp.garch.institute/)
+
+## AI infrastructure and financial markets
+
+I study how firms finance computing capacity and how electricity contracts connect technology companies with power producers.
 
 ## Volatility and crypto markets
 
@@ -32,9 +36,9 @@ Oil-price innovations, Treasury term premia and the interaction of energy infras
 
 FOMC language, voting rights, policy projections and their volatility content.
 
-## Climate risk and AI
+## Climate risk and credit markets
 
-Climate signals, credit intermediation, disclosure measurement, AI investment, financing and market structure.
+Climate disclosures, credit intermediation and debt ratings.
 
 ## Market design and institutions
 
